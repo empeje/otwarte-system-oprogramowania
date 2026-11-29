@@ -16,6 +16,7 @@
     "apps/*",
     "libs/*",
     "modules/*",
+    "!modules/mpj-cool",
     "tools/*",
     "content/*"
   ],

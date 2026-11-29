@@ -2,6 +2,8 @@ packages:
   - "apps/*"
   - "libs/*"
   - "modules/*"
+  # Legacy Jekyll blog: its postinstall (copy vendor sass) fails in CI and it is not part of the monorepo build.
+  - "!modules/mpj-cool"
   - "tools/*"
   - "content/*"
 
