@@ -2,45 +2,20 @@
 
 > A personal polyglot monorepo and software workspace maintained by [@empeje](https://github.com/empeje).
 
-## Structure & Taxonomy
+## Active Focus Projects
 
-```text
-.
-├── apps/               # Active web applications, bots, and extensions
-│   ├── my-custom-gpts  # Next.js directory and catalog of custom GPT prompts
-│   ├── next-dashboard  # Next.js financial dashboard UI & tests
-│   ├── mpj.io          # Personal portfolio & website (Elm + JS)
-│   ├── purr-spective   # Chrome extension for AI web credibility & fact checking
-│   ├── telecal         # Next.js calendar booking application
-│   ├── telecal-bot     # Telegram companion bot with iCal free-slot engine
-│   ├── tma-trial       # Telegram Mini App trial (React + Vite)
-│   └── webpigram       # Fullstack epigram platform (Docker / Fly.io)
-│
-├── libs/               # Reusable internal packages & utilities
-│   ├── biggest-number  # Algorithmic string comparator utility
-│   ├── ethereum-address-generator-js # BIP39 Web3 key & address utility
-│   ├── address-book-snap # MetaMask Snap for address book management
-│   ├── gas-fee-snap    # MetaMask Snap for gas fee estimation
-│   └── gnosis-snap     # MetaMask Snap for Gnosis Safe
-│
-├── modules/            # External public repositories linked via Git Submodules
-│   └── README.md       # Guide for adding and syncing standalone submodules
-│
-├── content/            # Writing, books, and educational content
-│   ├── journey-to-personal-software  # Draft of free book on Personal Software
-│   ├── codementor-guide              # Guides for freelance mentoring
-│   └── devops-article-series         # Articles on DevOps practices
-│
-├── tools/              # Developer tooling, infrastructure, and API test suites
-│   ├── midtrans-iris-collections     # Postman collection for Indonesian payout API
-│   ├── reverse-proxy-demo            # Multi-service Nginx reverse proxy Docker setup
-│   └── homebrew-bos-cli              # Homebrew tap formulae
-│
-├── archive/            # Historical workshops, tutorials, and course exercises
-│   └── ... (50+ past learning projects: Spring, Ruby, Haskell, Android, Webpack, etc.)
-│
-└── bin/                # Monorepo migration and repository scripts
-```
+| Project | Location | Type | Links / Description |
+|---|---|---|---|
+| **Custom GPTs** | [`apps/my-custom-gpts`](./apps/my-custom-gpts) | Next.js App | [Live Site](https://my-custom-gpts.vercel.app/) · Curated registry and documentation engine for specialized GPT prompts. |
+| **Journey to Personal Software** | [`content/journey-to-personal-software`](./content/journey-to-personal-software) | Book Draft | [Live Course (LiaScript)](https://liascript.github.io/course/?https://raw.githubusercontent.com/empeje/otwarte-system-oprogramowania/master/content/journey-to-personal-software/README.md#1) · Free book exploring digital craftsmanship and personal software. |
+
+### Incubator & Linked Submodules
+- **[empeje.github.io](./modules/empeje.github.io)**: Personal portfolio and incubator homepage hosted on GitHub Pages ([Live Site](https://empeje.github.io)).
+- **[Buccaneer System Design Camp](./modules/buccaneer-system-design-camp)**: System design curriculum, mental models ("The Code"), and hands-on labs ([GitHub](https://github.com/empeje/buccaneer-system-design-camp)).
+
+*(For the complete repository architecture, candidate reusable libraries, and archived coursework, see [MONOREPO_AUDIT.md](./MONOREPO_AUDIT.md).)*
+
+---
 
 ## Quick Start
 
@@ -55,20 +30,18 @@ git clone --recurse-submodules git@github.com:empeje/otwarte-system-oprogramowan
 cd otwarte-system-oprogramowania
 ```
 
-### 3. Install Dependencies
+### 3. Install & Run
 ```bash
+# Install workspace dependencies
 pnpm install
-```
 
-### 4. Common Commands
-```bash
-# Run tests across affected projects
+# Test affected packages
 pnpm test
 
-# Build all affected projects
+# Build affected packages
 pnpm build
 
-# Update all external git submodules
+# Pull latest commits for all git submodules
 pnpm submodule:update
 ```
 

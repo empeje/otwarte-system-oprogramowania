@@ -2,3 +2,11 @@
 	path = apps/webpigram/Fortune-OSX
 	url = https://github.com/johnpneumann/Fortune-OSX.git
 	branch = master
+[submodule "modules/buccaneer-system-design-camp"]
+	path = modules/buccaneer-system-design-camp
+	url = https://github.com/empeje/buccaneer-system-design-camp.git
+	branch = main
+[submodule "modules/empeje.github.io"]
+	path = modules/empeje.github.io
+	url = https://github.com/empeje/empeje.github.io.git
+	branch = main
