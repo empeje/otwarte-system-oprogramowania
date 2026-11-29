@@ -10,3 +10,7 @@
 	path = modules/empeje.github.io
 	url = https://github.com/empeje/empeje.github.io.git
 	branch = main
+[submodule "modules/bluedot-grants-intel"]
+	path = modules/bluedot-grants-intel
+	url = https://github.com/empeje/bluedot-grants-intel.git
+	branch = main
