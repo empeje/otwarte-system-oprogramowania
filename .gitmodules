@@ -14,3 +14,11 @@
 	path = modules/bluedot-grants-intel
 	url = https://github.com/empeje/bluedot-grants-intel.git
 	branch = main
+[submodule "modules/bakul"]
+	path = modules/bakul
+	url = https://github.com/empeje/bakul.git
+	branch = main
+[submodule "modules/bakul-mcp"]
+	path = modules/bakul-mcp
+	url = https://github.com/empeje/bakul-mcp.git
+	branch = master
