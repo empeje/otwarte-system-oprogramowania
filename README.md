@@ -13,8 +13,6 @@
 - **[empeje.github.io](./modules/empeje.github.io)**: Personal portfolio and incubator homepage hosted on GitHub Pages ([Live Site](https://empeje.github.io)).
 - **[Buccaneer System Design Camp](./modules/buccaneer-system-design-camp)**: System design curriculum, mental models ("The Code"), and hands-on labs ([GitHub](https://github.com/empeje/buccaneer-system-design-camp)).
 
-*(For the complete repository architecture, candidate reusable libraries, and archived coursework, see [MONOREPO_AUDIT.md](./MONOREPO_AUDIT.md).)*
-
 ---
 
 ## Quick Start
