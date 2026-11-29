@@ -1,2 +1,11 @@
-packages: 
-  - "packages/*"
+packages:
+  - "apps/*"
+  - "libs/*"
+  - "modules/*"
+  - "tools/*"
+  - "content/*"
+
+catalog:
+  typescript: ~5.7.2
+  prettier: ^3.2.4
+  vitest: ^3.2.6
