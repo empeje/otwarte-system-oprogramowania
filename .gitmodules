@@ -42,3 +42,7 @@
 	path = modules/tdd-playground
 	url = https://github.com/empeje/tdd-playground.git
 	branch = master
+[submodule "modules/mpj-cool"]
+	path = modules/mpj-cool
+	url = https://github.com/empeje/mpj-cool.git
+	branch = master
