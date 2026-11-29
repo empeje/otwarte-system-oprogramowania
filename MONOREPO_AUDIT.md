@@ -2,26 +2,26 @@
 
 > **Date:** November 2026  
 > **Repository:** `otwarte-system-oprogramowania`  
-> **Status:** Discovery & Planning (Saved for future action)
+> **Status:** Modernized & Verified in CI (Passing)
 
 ---
 
 ## 1. Candidate Reusable Libraries & Modules
 
-A list of valuable logic, modules, and templates discovered across the 57 packages in this monorepo that can be extracted, standardized, and reused.
+A list of valuable logic, modules, and templates discovered across the monorepo packages that can be extracted, standardized, and cataloged.
 
-| # | Candidate / Library Name | Source Location | Description & Reusability | Target Format |
-|---|-------------------------|-----------------|---------------------------|---------------|
-| 1 | **`iCal & Free-Slot Engine`** | `packages/telecal-bot` (`iCalManager.js`), `packages/telecal` | Fetches remote iCal calendars, parses date ranges, and calculates free slot intervals (`generateFreeSlots`). Standalone calendar engine for bots & booking widgets. | Internal TS/JS Library (`@empeje/ical-slots`) |
-| 2 | **`Prompt Template Registry & Generator`** | `packages/my-custom-gpts` | Standardized prompt storage (`prompts/*.txt`), metadata index (`manifest.json`), and generator scripts to publish prompt catalogues. | Shared Prompt Kit / CLI Generator |
-| 3 | **`AI Web Credibility / Sidebar Scaffold`** | `packages/purr-spective` | Manifest V3 Chrome extension architecture with sidebar injection, background workers, message passing, and LLM page analysis pipeline. | Extension Boilerplate / Starter Kit |
-| 4 | **`Dashboard UI Kit & Types`** | `packages/next-dashboard` | Modern Next.js + Tailwind UI components, TypeScript types, and Jest test patterns. | Shared UI Component Library |
-| 5 | **`Ethereum Keypair & Address Generator`** | `packages/ethereum-address-generator-js` | BIP39 mnemonic seed generation, key derivation, and checksummed address formatting. Modernizable with `viem` / `@noble/curves`. | Micro-utility package (`@empeje/crypto-keys`) |
-| 6 | **`MetaMask Snaps Framework Kit`** | `packages/address-book-snap`, `packages/gas-fee-snap`, `packages/gnosis-snap` | Snap lifecycle management, custom UI dialogs, background RPC routing, and Snap unit test patterns. | Snap Starter Template / `@empeje/snap-kit` |
-| 7 | **`Midtrans Iris Payout API Test Suite`** | `packages/midtrans-iris-collections` | Postman collections and environment with pre/post-request scripts for testing and chaining Indonesian disbursement APIs. | API Test Suite / Typed TS Client |
-| 8 | **`Multi-Service Nginx Reverse Proxy Blueprint`** | `packages/reverse-proxy-demo` | Docker Compose + Nginx multi-service reverse proxy (`conf.d`, upstream definitions) for orchestrating polyglot apps locally. | Shared Dev Infrastructure Template |
-| 9 | **`Biggest Number Concatenation Sort`** | `packages/biggest-number` | Custom string comparator algorithm for largest integer arrangement from array values. | Micro-utility package |
-| 10 | **`Polyglot TDD Problem Harness`** | `packages/tdd-playground` | Shared algorithm problem specs with multi-language test runners across Python, Ruby, JavaScript, and Common Lisp. | Kata / Benchmarking Harness |
+| # | Candidate / Library Name | Current Location | Description & Reusability | Target Format |
+|---|-------------------------|------------------|---------------------------|---------------|
+| 1 | **`iCal & Free-Slot Engine`** | `apps/telecal-bot` (`iCalManager.js`), `apps/telecal` | Fetches remote iCal calendars, parses date ranges, and calculates free slot intervals (`generateFreeSlots`). Standalone calendar engine for bots & booking widgets. | Internal TS/JS Library (`@empeje/ical-slots`) |
+| 2 | **`Prompt Template Registry & Generator`** | `apps/my-custom-gpts` | Standardized prompt storage (`prompts/*.txt`), metadata index (`manifest.json`), and generator scripts to publish prompt catalogues. | Shared Prompt Kit / CLI Generator |
+| 3 | **`AI Web Credibility / Sidebar Scaffold`** | `apps/purr-spective` | Manifest V3 Chrome extension architecture with sidebar injection, background workers, message passing, and LLM page analysis pipeline. | Extension Boilerplate / Starter Kit |
+| 4 | **`Dashboard UI Kit & Types`** | `apps/next-dashboard` | Modern Next.js + Tailwind UI components, TypeScript types, and Jest test patterns. | Shared UI Component Library |
+| 5 | **`Ethereum Keypair & Address Generator`** | `libs/ethereum-address-generator-js` | BIP39 mnemonic seed generation, key derivation, and checksummed address formatting. Modernizable with `viem` / `@noble/curves`. | Micro-utility package (`@empeje/crypto-keys`) |
+| 6 | **`MetaMask Snaps Framework Kit`** | `libs/address-book-snap`, `libs/gas-fee-snap`, `libs/gnosis-snap` | Snap lifecycle management, custom UI dialogs, background RPC routing, and Snap unit test patterns. | Snap Starter Template / `@empeje/snap-kit` |
+| 7 | **`Midtrans Iris Payout API Test Suite`** | `tools/midtrans-iris-collections` | Postman collections and environment with pre/post-request scripts for testing and chaining Indonesian disbursement APIs. | API Test Suite / Typed TS Client |
+| 8 | **`Multi-Service Nginx Reverse Proxy Blueprint`** | `tools/reverse-proxy-demo` | Docker Compose + Nginx multi-service reverse proxy (`conf.d`, upstream definitions) for orchestrating polyglot apps locally. | Shared Dev Infrastructure Template |
+| 9 | **`Biggest Number Concatenation Sort`** | `libs/biggest-number` | Custom string comparator algorithm for largest integer arrangement from array values. | Micro-utility package |
+| 10 | **`Polyglot TDD Problem Harness`** | `archive/tdd-playground` | Shared algorithm problem specs with multi-language test runners across Python, Ruby, JavaScript, and Common Lisp. | Kata / Benchmarking Harness |
 
 ---
 
@@ -147,4 +147,56 @@ otwarte-system-oprogramowania/
 | **Commit history** | Unified single commit across all projects | Two-step (commit in submodule, then lock SHA in parent) |
 | **GitHub presence** | Lives exclusively inside this monorepo | Retains standalone GitHub repo, stars, issues, releases |
 | **CI complexity** | Simple standard checkout | Requires `submodules: recursive` (and PAT if private) |
+
+---
+
+## 4. Implementation Record & Verified Architecture
+
+As of November 29, 2026, the modernization roadmap and git submodules preparation have been fully implemented and verified against GitHub Actions CI.
+
+### Summary of Changes Completed
+
+1. **Taxonomy & Directory Layout (`git mv`)**:
+   - `apps/`: Active applications (`my-custom-gpts`, `next-dashboard`, `mpj.io`, `purr-spective`, `telecal`, `telecal-bot`, `tma-trial`, `webpigram`).
+   - `libs/`: Reusable internal packages (`biggest-number`, `ethereum-address-generator-js`, `address-book-snap`, `gas-fee-snap`, `gnosis-snap`).
+   - `modules/`: Dedicated location for future Git Submodules, equipped with `modules/README.md`.
+   - `content/`: Writing and books (`journey-to-personal-software`, `codementor-guide`, `devops-article-series`).
+   - `tools/`: Infrastructure blueprints and test suites (`midtrans-iris-collections`, `reverse-proxy-demo`, `homebrew-bos-cli`).
+   - `archive/`: 38 historical workshops and learning projects cleanly isolated.
+
+2. **Submodule Architecture & Resolution**:
+   - Registered `apps/webpigram/Fortune-OSX` in root `.gitmodules` using its public HTTPS remote (`https://github.com/johnpneumann/Fortune-OSX.git`).
+   - Removed orphaned submodule gitlinks (`arbitrum`, `optimism`) in `archive/blockchain-developer-bootcamp-final-project`.
+   - Verified recursive checkout succeeds with `git submodule update --init --recursive`.
+
+3. **Workspace Configuration (pnpm + Nx)**:
+   - Root `pnpm-workspace.yaml` links `apps/*`, `libs/*`, `modules/*`, `tools/*`, `content/*`.
+   - Added `catalog:` defining standard versions for `typescript` (`~5.7.2`), `prettier` (`^3.2.4`), and `vitest` (`^3.2.6`).
+   - Configured `nx.json` with `namedInputs` and `targetDefaults` for caching `build`, `test`, and `lint`.
+   - Purged obsolete legacy dependencies (`@nrwl/linter`, `cpx`, `jshint`, `uglify-js`, `onchange`) from root `package.json`.
+   - Removed redundant nested `nx.json` and `pnpm-workspace.yaml` inside `archive/tdd-playground`.
+
+4. **Multi-Runtime Tooling**:
+   - Added `.tool-versions` and `mise.toml` configuring Node.js 20, Python 3.11, Ruby 3.2, and Java 21.
+
+5. **CI/CD Pipeline (`.github/workflows/monorepo-ci.yml`)**:
+   - Enabled `submodules: recursive` and `fetch-depth: 0` in checkout.
+   - Replaced obsolete placeholder scripts with `nx affected -t build` and `nx affected -t test`.
+   - Removed legacy Android 25 SDK download overhead and unused pip cache configuration.
+   - Verified: CI build runs in ~35s and passes completely green.
+
+---
+
+## 5. Next Phase: Library Cataloging Roadmap
+
+When ready to catalog and package the candidate libraries from Section 1:
+
+1. **`@empeje/ical-slots`**:
+   - Extract `iCalManager.js` and `templates.js` from `apps/telecal-bot` into `libs/ical-slots`.
+   - Add TypeScript types, unit tests with `vitest`, and export `generateFreeSlots()` and `getAppointments()`.
+2. **`@empeje/custom-gpts`**:
+   - Extract prompt generator script from `apps/my-custom-gpts` into a reusable CLI tool in `tools/prompt-registry`.
+3. **`@empeje/snap-kit`**:
+   - Consolidate common patterns from `libs/address-book-snap`, `libs/gas-fee-snap`, and `libs/gnosis-snap` into a shared template.
+
 
