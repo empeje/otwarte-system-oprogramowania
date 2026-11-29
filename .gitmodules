@@ -22,3 +22,19 @@
 	path = modules/bakul-mcp
 	url = https://github.com/empeje/bakul-mcp.git
 	branch = master
+[submodule "modules/OfflineShelf"]
+	path = modules/OfflineShelf
+	url = https://github.com/empeje/OfflineShelf.git
+	branch = main
+[submodule "modules/gemma-4-developer-agent-paper"]
+	path = modules/gemma-4-developer-agent-paper
+	url = https://github.com/empeje/gemma-4-developer-agent-paper.git
+	branch = main
+[submodule "modules/gemma-4-developer-agent"]
+	path = modules/gemma-4-developer-agent
+	url = https://github.com/empeje/gemma-4-developer-agent.git
+	branch = main
+[submodule "modules/lexsi-ai-hackathon"]
+	path = modules/lexsi-ai-hackathon
+	url = https://github.com/empeje/lexsi-ai-hackathon.git
+	branch = main
