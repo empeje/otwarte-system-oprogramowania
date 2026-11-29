@@ -46,3 +46,11 @@
 	path = modules/mpj-cool
 	url = https://github.com/empeje/mpj-cool.git
 	branch = master
+[submodule "modules/fork-AI-for-Trading"]
+	path = modules/fork-AI-for-Trading
+	url = https://github.com/empeje/fork-AI-for-Trading.git
+	branch = master
+[submodule "modules/fork-artificial-intelligence-for-trading"]
+	path = modules/fork-artificial-intelligence-for-trading
+	url = https://github.com/empeje/fork-artificial-intelligence-for-trading.git
+	branch = master
