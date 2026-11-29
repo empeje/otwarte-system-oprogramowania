@@ -2,17 +2,6 @@
 
 > A personal polyglot monorepo and software workspace maintained by [@empeje](https://github.com/empeje).
 
-## Active Focus Projects
-
-| Project | Location | Type | Links / Description |
-|---|---|---|---|
-| **Custom GPTs** | [`apps/my-custom-gpts`](./apps/my-custom-gpts) | Next.js App | [Live Site](https://my-custom-gpts.vercel.app/) · Curated registry and documentation engine for specialized GPT prompts. |
-| **Journey to Personal Software** | [`content/journey-to-personal-software`](./content/journey-to-personal-software) | Book Draft | [Live Course (LiaScript)](https://liascript.github.io/course/?https://raw.githubusercontent.com/empeje/otwarte-system-oprogramowania/master/content/journey-to-personal-software/README.md#1) · Free book exploring digital craftsmanship and personal software. |
-
-### Incubator & Linked Submodules
-- **[empeje.github.io](./modules/empeje.github.io)**: Personal portfolio and incubator homepage hosted on GitHub Pages ([Live Site](https://empeje.github.io)).
-- **[Buccaneer System Design Camp](./modules/buccaneer-system-design-camp)**: System design curriculum, mental models ("The Code"), and hands-on labs ([GitHub](https://github.com/empeje/buccaneer-system-design-camp)).
-
 ---
 
 ## Quick Start
