@@ -1,0 +1,4 @@
+[submodule "apps/webpigram/Fortune-OSX"]
+	path = apps/webpigram/Fortune-OSX
+	url = https://github.com/johnpneumann/Fortune-OSX.git
+	branch = master
