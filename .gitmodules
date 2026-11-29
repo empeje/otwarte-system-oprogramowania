@@ -38,3 +38,7 @@
 	path = modules/lexsi-ai-hackathon
 	url = https://github.com/empeje/lexsi-ai-hackathon.git
 	branch = main
+[submodule "modules/tdd-playground"]
+	path = modules/tdd-playground
+	url = https://github.com/empeje/tdd-playground.git
+	branch = master

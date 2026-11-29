@@ -21,7 +21,7 @@ A list of valuable logic, modules, and templates discovered across the monorepo 
 | 7 | **`Midtrans Iris Payout API Test Suite`** | `tools/midtrans-iris-collections` | Postman collections and environment with pre/post-request scripts for testing and chaining Indonesian disbursement APIs. | API Test Suite / Typed TS Client |
 | 8 | **`Multi-Service Nginx Reverse Proxy Blueprint`** | `tools/reverse-proxy-demo` | Docker Compose + Nginx multi-service reverse proxy (`conf.d`, upstream definitions) for orchestrating polyglot apps locally. | Shared Dev Infrastructure Template |
 | 9 | **`Biggest Number Concatenation Sort`** | `libs/biggest-number` | Custom string comparator algorithm for largest integer arrangement from array values. | Micro-utility package |
-| 10 | **`Polyglot TDD Problem Harness`** | `archive/tdd-playground` | Shared algorithm problem specs with multi-language test runners across Python, Ruby, JavaScript, and Common Lisp. | Kata / Benchmarking Harness |
+| 10 | **`Polyglot TDD Problem Harness`** | `modules/tdd-playground` (submodule) | Shared algorithm problem specs with multi-language test runners across Python, Ruby, JavaScript, and Common Lisp. | Kata / Benchmarking Harness |
 
 ---
 
@@ -174,7 +174,7 @@ As of November 29, 2026, the modernization roadmap and git submodules preparatio
    - Added `catalog:` defining standard versions for `typescript` (`~5.7.2`), `prettier` (`^3.2.4`), and `vitest` (`^3.2.6`).
    - Configured `nx.json` with `namedInputs` and `targetDefaults` for caching `build`, `test`, and `lint`.
    - Purged obsolete legacy dependencies (`@nrwl/linter`, `cpx`, `jshint`, `uglify-js`, `onchange`) from root `package.json`.
-   - Removed redundant nested `nx.json` and `pnpm-workspace.yaml` inside `archive/tdd-playground`.
+   - Removed redundant nested `nx.json` and `pnpm-workspace.yaml` inside `archive/tdd-playground`. (Superseded: the snapshot was replaced by the `modules/tdd-playground` submodule, which tracks the standalone `empeje/tdd-playground` repo.)
 
 4. **Multi-Runtime Tooling**:
    - Added `.tool-versions` and `mise.toml` configuring Node.js 20, Python 3.11, Ruby 3.2, and Java 21.
