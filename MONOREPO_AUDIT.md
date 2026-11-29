@@ -36,7 +36,6 @@ Group the flat `packages/*` structure by project lifecycle and domain:
   - `telecal` (Next.js appointment app)
   - `my-custom-gpts` (Next.js GPT directory)
   - `webpigram` (Fly.io fullstack app)
-  - `mpj.io` (Personal website)
   - `purr-spective` (Chrome extension)
 - **`libs/`**: Extracted shared libraries (e.g., `ical-slots`, `ui-kit`, `snap-kit`)
 - **`content/`**: Writing, books, and courses
@@ -157,7 +156,7 @@ As of November 29, 2026, the modernization roadmap and git submodules preparatio
 ### Summary of Changes Completed
 
 1. **Taxonomy & Directory Layout (`git mv`)**:
-   - `apps/`: Active applications (`my-custom-gpts`, `next-dashboard`, `mpj.io`, `purr-spective`, `telecal`, `telecal-bot`, `tma-trial`, `webpigram`).
+   - `apps/`: Active applications (`my-custom-gpts`, `next-dashboard`, `purr-spective`, `telecal`, `telecal-bot`, `tma-trial`, `webpigram`).
    - `libs/`: Reusable internal packages (`biggest-number`, `ethereum-address-generator-js`, `address-book-snap`, `gas-fee-snap`, `gnosis-snap`).
    - `modules/`: Dedicated location for future Git Submodules, equipped with `modules/README.md`.
    - `content/`: Writing and books (`journey-to-personal-software`, `codementor-guide`, `devops-article-series`).
