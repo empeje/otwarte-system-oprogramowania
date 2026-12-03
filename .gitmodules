@@ -54,3 +54,7 @@
 	path = modules/fork-artificial-intelligence-for-trading
 	url = https://github.com/empeje/fork-artificial-intelligence-for-trading.git
 	branch = master
+[submodule "modules/junto-fellowship-for-ai-safety"]
+	path = modules/junto-fellowship-for-ai-safety
+	url = git@github.com:empeje/junto-fellowship-for-ai-safety.git
+	branch = main
